@@ -68,8 +68,8 @@ Most probably, you will need to disable shadows in the website settings to get b
 
 As the last steps, adjust widgets placing (you will need to save new settings and apply new URL to the OBS browser) and OBS browser overlay size. After the overlay size has been roughly set, you may crop the overlay instead of resize by holding "Alt" key while adjusting overlay borders.
 
-Please note, that Chroma Key processing is a tough computational task, so you will need a computer with a decent CPU to avoid lags and frame drops.``
+Please note, that Chroma Key processing is a tough computational task, so you will need a computer with a decent CPU to avoid lags and frame drops.
 
-https://www.youtube.com/embed/5g_HXKUTrLw
+https://www.youtube.com/embed/5g_HXKUTrLw 
 
-**As always, Joystick Visualizer is completely free for use and copy. If you like it, feel free to donate =)**
+_**As always, Joystick Visualizer is completely free for use and copy. If you like it, feel free to donate =)**_
