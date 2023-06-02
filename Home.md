@@ -61,6 +61,6 @@ As the last steps, adjust widgets placing (you will need to save new settings an
 
 Please note, that Chroma Key processing is a tough computational task, so you will need a computer with a decent CPU to avoid lags and frame drops.
 
-https://www.youtube.com/embed/5g_HXKUTrLw 
+https://www.youtube.com/5g_HXKUTrLw
 
 _**As always, Joystick Visualizer is completely free for use and copy. If you like it, feel free to donate =)**_
