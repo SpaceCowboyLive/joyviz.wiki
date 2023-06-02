@@ -5,7 +5,7 @@ Yep, there are only few widgets, but layout still may be complex enough.
 
 As it utilizes JavaScript Gamepad API, it can support up to 4 devices.
 
-**It's highly recommended to use Chrome-based web browser since Firefox doesn't see all possible axes.**
+**It's highly recommended to use Chrome-based web browser since Firefox doesn't see all possible axis.**
 
 Important notice. The JoyViz does not store your personal data, nor uses cookies. All presets you'd made are stored at your web-browser local storage.
 
