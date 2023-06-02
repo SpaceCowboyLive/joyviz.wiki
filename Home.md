@@ -3,8 +3,6 @@
 This simple web page is used to visualize your joystick buttons and axes.
 Yep, there are only few widgets, but layout still may be complex enough.
 
-There is direct link to the preset shown above: [http://a.teall.info/joystick/?c=%5B%5B%5B3-460-260-%22PITCH%22-%22ROLL%22-0-%5B1...](https://web.archive.org/web/20220908010515/http://a.teall.info/joystick/?c=%5B%5B%5B3-460-260-%22PITCH%22-%22ROLL%22-0-%5B1-1%5D-%5B1-2%5D-%5B%3B1-1-0-0%5D-%5B%3B1-1-0-0%5D%5D-%5B1-475-200-%22YAW%22-%5B1-6%5D-%5B%3B1-1-0%5D%5D-%5B0-390-245-%22FIRE%22-0-0-%5B1-1-0%5D%5D-%5B2-595-260-%22throttle%22-0-%5B1-7%5D-%5B%3B1-1-0-1%5D%5D-%5B4-400-210-%22A%22-1-%2240%22-%5B1-7%5D-%5B%3B0.5-0.5-0%5D%5D-%5B5-390-315-%22hat%22-%5B1-10%5D%5D-%5B0-450-145-%22big%20button%22-1-%22160%22-%5B1-2-0%5D%5D-%5B4-670-140-%22%E2%96%B2%22-0-%2245%22-%5B1-10%5D-%5B%3B1.1-%3B0.9-0%5D%5D-%5B4-670-170-%22%E2%96%BC%22-0-%2245%22-%5B1-10%5D-%5B0.05-0.15-0%5D%5D-%5B6-420-95-%22Test%20example%20layout%22-130-0%5D-%5B6-710-140-%22hat%20buttons%22-70-1%5D%5D-%5B%22%23f08020%22-%22%23000000c0%22-1-%22%23000000e0%22-1.5-0.5-%22Euro%20Caps-%20Arial%22-130-100-100-1-%22%23505050%22-%22%2300ff00%22-0.02-10%5D%5D&norun)
-
 As it utilizes JavaScript Gamepad API, it can support up to 4 devices.
 
 **It's highly recommended to use Chrome-based web browser since Firefox doesn't see all possible axes.**
@@ -71,5 +69,7 @@ Most probably, you will need to disable shadows in the website settings to get b
 As the last steps, adjust widgets placing (you will need to save new settings and apply new URL to the OBS browser) and OBS browser overlay size. After the overlay size has been roughly set, you may crop the overlay instead of resize by holding "Alt" key while adjusting overlay borders.
 
 Please note, that Chroma Key processing is a tough computational task, so you will need a computer with a decent CPU to avoid lags and frame drops.
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/5g_HXKUTrLw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 
 **As always, Joystick Visualizer is completely free for use and copy. If you like it, feel free to donate =)**
