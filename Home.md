@@ -9,10 +9,11 @@ As it utilizes JavaScript Gamepad API, it can support up to 4 devices.
 
 Important notice. The JoyViz does not store your personal data, nor uses cookies. All presets you'd made are stored at your web-browser local storage.
 
-The visualizer was (in primary) created for using whilst playing Elite: Dangerous. Of course, it may also be used in other various simulator games. My friend [CMDR [Dax]](https://www.youtube.com/channel/UCkwlEwmqDYMHngtps6d7YVA) requested visualizer that is as much flexible as possible to freely support his 2 joysticks with throttle and pedals setup.
+The visualizer was (in primary) created for using whilst playing Elite: Dangerous. Of course, it may also be used in other various simulator games. [CMDR [Dax]](https://www.youtube.com/channel/UCkwlEwmqDYMHngtps6d7YVA) requested visualizer that is as much flexible as possible to freely support his 2 joysticks with throttle and pedals setup.
 
 This visualizer is good at use as a "Browser" source in OBS application.
-I asked CMDR [Dax] to give me a sight on his experience of using the visualizer with OBS. Here is his comprehensive answer:
+
+CMDR [Dax] gave insight on their experience of using the visualizer with OBS. Here is their comprehensive answer:
 
 ## Using Joystick Visualizer in OBS
 
