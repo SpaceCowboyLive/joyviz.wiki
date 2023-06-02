@@ -1,4 +1,4 @@
-# Welcome to the JoyViz wiki!
+``# Welcome to the JoyViz wiki!
 
 This simple web page is used to visualize your joystick buttons and axes.
 Yep, there are only few widgets, but layout still may be complex enough.
@@ -68,7 +68,7 @@ Most probably, you will need to disable shadows in the website settings to get b
 
 As the last steps, adjust widgets placing (you will need to save new settings and apply new URL to the OBS browser) and OBS browser overlay size. After the overlay size has been roughly set, you may crop the overlay instead of resize by holding "Alt" key while adjusting overlay borders.
 
-Please note, that Chroma Key processing is a tough computational task, so you will need a computer with a decent CPU to avoid lags and frame drops.
+Please note, that Chroma Key processing is a tough computational task, so you will need a computer with a decent CPU to avoid lags and frame drops.``
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/5g_HXKUTrLw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 
